@@ -4,4 +4,12 @@ if not status_ok then
 	return
 end
 
-colorizer.setup({ "*" }, { names = false })
+colorizer.setup({
+	options = {
+		parsers = {
+			names = {
+				enable = false,
+			},
+		},
+	},
+})
