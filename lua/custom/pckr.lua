@@ -71,7 +71,7 @@ pckr.add({
 	"lewis6991/gitsigns.nvim", -- Sign column git info
 	"lukas-reineke/indent-blankline.nvim", -- Indentation guide lines
 	"mfussenegger/nvim-dap", -- Debug adapter
-	"norcalli/nvim-colorizer.lua", -- Hex code colourizer
+	"catgoose/nvim-colorizer.lua", -- Hex code colourizer
 	"nvim-lua/popup.nvim", -- Popup API
 	{
 		"nvim-telescope/telescope.nvim", -- Extendable fuzzy finder
