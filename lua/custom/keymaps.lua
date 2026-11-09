@@ -70,6 +70,10 @@ map("!a", "=d", function()
 end, { expr = true })
 
 map("!a", "=t", function()
+	return os.date("%H:%M:%S")
+end, { expr = true })
+
+map("!a", "=s", function()
 	return os.date("!%Y-%m-%dT%H:%M:%SZ") -- '!' prefix returns UTC time
 end, { expr = true })
 
