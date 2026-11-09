@@ -13,11 +13,9 @@ mason_null_ls.setup({
 	-- https://github.com/nvimtools/none-ls.nvim/blob/main/doc/BUILTINS.md
 	ensure_installed = {
 		"buf",
-		"checkmake",
 		"clang_format",
 		"cmake_lint",
 		"delve",
-		"dotenv_linter",
 		"firefox-debug-adapter",
 		"gitlint",
 		"go-debug-adapter",
@@ -47,8 +45,6 @@ local formatting = null_ls.builtins.formatting
 null_ls.setup({
 	sources = {
 		diagnostics.buf,
-		diagnostics.checkmake,
-		diagnostics.dotenv_linter,
 		diagnostics.gitlint,
 		diagnostics.golangci_lint,
 		diagnostics.hadolint,
