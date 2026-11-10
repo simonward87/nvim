@@ -1,4 +1,4 @@
--- disable netrw in favour of nvim-tree
+-- Disable netrw in favour of nvim-tree
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
 vim.g.loaded_netrwSettings = 1
@@ -6,6 +6,9 @@ vim.g.loaded_netrwSettings = 1
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
+-- Providers are external processes that supply functionality to the editor
+-- (such as language integration or system clipboard access)—these language
+-- runtimes and system services are delegated to external packages.
 vim.g.python3_host_prog = vim.fn.expand("~/.local/venvs/neovim/bin/python")
 vim.g.ruby_host_prog = "/usr/bin/ruby"
 
