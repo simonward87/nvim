@@ -31,6 +31,7 @@ local ensure_installed = {
 	"python",
 	"query",
 	"regex",
+	"rust",
 	"scss",
 	"sql",
 	"svelte",
@@ -40,6 +41,7 @@ local ensure_installed = {
 	"tsx",
 	"typescript",
 	"vue",
+	"yaml",
 	"zig",
 }
 
@@ -61,11 +63,7 @@ end
 
 vim.api.nvim_create_autocmd("FileType", {
 	callback = function(args)
-		-- Enable syntax highlighting (safely ignore filetypes without a parser)
-		local ok = pcall(vim.treesitter.start, args.buf)
-		if not ok then
-			return
-		end
+		pcall(vim.treesitter.start, args.buf)
 
 		-- Enable folding (optional)
 		-- vim.wo[0][0].foldexpr = "v:lua.vim.treesitter.foldexpr()"
