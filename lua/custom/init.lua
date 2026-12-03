@@ -3,7 +3,7 @@ require("custom.options")
 require("custom.filetypes")
 require("custom.keymaps")
 require("custom.autocmd")
-require("custom.pack")
+require("custom.plugins")
 
 if vim.uv.os_uname().sysname == "Darwin" then
 	require("custom.lsp")
