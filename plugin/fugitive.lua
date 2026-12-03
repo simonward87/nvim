@@ -1,3 +1,9 @@
+vim.api.nvim_create_user_command("Git", function(opts)
+	vim.api.nvim_del_user_command("Git")
+	vim.cmd.packadd("vim-fugitive")
+	vim.cmd("Git " .. opts.args)
+end, { nargs = "*" })
+
 local function map(mode, lhs, rhs, opts)
 	local defaults = { noremap = true, silent = true }
 	vim.keymap.set(mode, lhs, rhs, opts or defaults)

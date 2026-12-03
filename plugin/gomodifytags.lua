@@ -1,7 +1,8 @@
-local status_ok, gomodifytags = pcall(require, "gomodifytags")
-if not status_ok then
-	print("Error loading plugin: gomodifytags")
-	return
-end
-
-gomodifytags.setup()
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "go",
+  once = true,
+  callback = function()
+    vim.cmd.packadd("gomodifytags")
+	-- require("gomodifytags").setup()
+  end,
+})
