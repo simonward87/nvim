@@ -9,4 +9,4 @@ if vim.uv.os_uname().sysname == "Darwin" then
 	require("custom.lsp")
 end
 
-vim.cmd.colorscheme("k-dark")
+vim.cmd.colorscheme("k-day")

@@ -54,7 +54,7 @@
     },
     "k.nvim": {
       "rev": "dbb68f4029e1e2d67ae96c93e22ee25b3c436beb",
-      "src": "/Users/simonward/Work/projects/plugins/nvim/k.nvim"
+      "src": "file:///Users/simonward/Work/projects/plugins/nvim/k.nvim"
     },
     "mason-lspconfig.nvim": {
       "rev": "761d376b5fbe6b21f659432ffadc1205c660176c",

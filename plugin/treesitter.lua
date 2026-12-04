@@ -45,15 +45,15 @@ local ensure_installed = {
 	"zig",
 }
 
-local status_ok, configs = pcall(require, "nvim-treesitter.config")
-if not status_ok then
+local ok, cfg = pcall(require, "nvim-treesitter.config")
+if not ok then
 	print("Error loading plugin: nvim-treesitter.config")
 	return
 end
 
 local to_install = vim.iter(ensure_installed)
 	:filter(function(parser)
-		return not vim.tbl_contains(configs.get_installed(), parser)
+		return not vim.tbl_contains(cfg.get_installed(), parser)
 	end)
 	:totable()
 
@@ -70,6 +70,6 @@ vim.api.nvim_create_autocmd("FileType", {
 		-- vim.wo[0][0].foldmethod = "expr"
 
 		-- Enable indentation (optional / experimental)
-		vim.bo[args.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+		-- vim.bo[args.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
 	end,
 })
