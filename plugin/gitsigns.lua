@@ -3,8 +3,8 @@ vim.api.nvim_create_autocmd({ "BufReadPost", "BufNewFile" }, {
 	callback = function()
 		vim.cmd.packadd("gitsigns.nvim")
 
-		local ok, gitsigns = pcall(require, "gitsigns")
-		if not ok then
+		local status_ok, gitsigns = pcall(require, "gitsigns")
+		if not status_ok then
 			print("Error loading plugin: gitsigns")
 			return
 		end
