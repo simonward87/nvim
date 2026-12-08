@@ -45,8 +45,8 @@ local ensure_installed = {
 	"zig",
 }
 
-local ok, cfg = pcall(require, "nvim-treesitter.config")
-if not ok then
+local status_ok, cfg = pcall(require, "nvim-treesitter.config")
+if not status_ok then
 	print("Error loading plugin: nvim-treesitter.config")
 	return
 end

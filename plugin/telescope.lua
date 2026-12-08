@@ -1,27 +1,27 @@
 local function load_telescope()
-  vim.cmd.packadd("plenary.nvim")
-  vim.cmd.packadd("telescope.nvim")
-  require("telescope").setup({})
+	vim.cmd.packadd("plenary.nvim")
+	vim.cmd.packadd("telescope.nvim")
+	require("telescope").setup({})
 end
 
 vim.keymap.set("n", "<leader>f", function()
-  load_telescope()
-  require("telescope.builtin").find_files()
+	load_telescope()
+	require("telescope.builtin").find_files()
 end, { desc = "Find files", noremap = true, silent = true })
 
 vim.keymap.set("n", "<leader>h", function()
-  load_telescope()
-  require("telescope.builtin").help_tags()
+	load_telescope()
+	require("telescope.builtin").help_tags()
 end, { desc = "Help tags", noremap = true, silent = true })
 
 vim.keymap.set("n", "<leader>m", function()
-  load_telescope()
-  require("telescope.builtin").keymaps()
+	load_telescope()
+	require("telescope.builtin").keymaps()
 end, { desc = "Keymaps", noremap = true, silent = true })
 
 vim.keymap.set("n", "<C-t>", function()
-  load_telescope()
-  require("telescope.builtin").live_grep()
+	load_telescope()
+	require("telescope.builtin").live_grep()
 end, { desc = "Live grep", noremap = true, silent = true })
 
 local actions = require("telescope.actions")
