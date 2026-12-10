@@ -39,7 +39,7 @@ end
 create_autocmd("TextYankPost", {
 	group = create_augroup("HighlightSelectionOnYank", { clear = true }),
 	callback = function()
-		vim.hl.on_yank({
+		vim.hl.hl_op({
 			higroup = "IncSearch",
 			timeout = 320,
 		})
